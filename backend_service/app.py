@@ -44,8 +44,8 @@ def audio_service():
     # Save transcript
     with open(transcript_path, "w", encoding="utf-8") as f:
         f.write(str(response))
-        
-    return jsonify({"message":"file recieved successfully", "fileName":filename, "transcript":str(response.transcript)}), 200
+
+    return jsonify({"message":"Audio transcripted successfully", "fileName":filename, "transcript":str(response.transcript)}), 200
 
 
 
